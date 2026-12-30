@@ -1,0 +1,11 @@
+def simple_interest(p, t, r):
+    si = (p * t * r) / 100
+    return si
+
+p = float(input("Enter principal amount: "))
+t = float(input("Enter time: "))
+r = float(input("Enter rate of interest: "))
+
+result = simple_interest(p, t, r)
+
+print("Simple Interest =", result)
