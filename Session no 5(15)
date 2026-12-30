@@ -1,0 +1,17 @@
+# Recursive
+def power(a, n):
+    if n == 0:
+        return 1
+    return a * power(a, n - 1)
+
+a = int(input("Enter base: "))
+n = int(input("Enter power: "))
+
+print("Recursive:", power(a, n))
+
+# Iterative
+result = 1
+for i in range(n):
+    result = result * a
+
+print("Iterative:", result)
