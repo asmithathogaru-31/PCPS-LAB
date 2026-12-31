@@ -1,0 +1,7 @@
+s = "hello world hello python"
+d = {}
+
+for word in s.split():
+    d[word] = d.get(word, 0) + 1
+
+print("Word Frequency:", d)
